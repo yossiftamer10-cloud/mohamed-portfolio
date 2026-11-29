@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Ahmed Fathy — Performance Marketer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#0a0a0a;--soft:#f2f2f0;--mute:#6b6b68;--line:#e4e4e1;--inv-bg:#0a0a0a;--inv-fg:#fff;--inv-mute:#a3a3a0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a;--fg:#fff;--soft:#161615;--mute:#a3a3a0;--line:#2a2a28;--inv-bg:#fff;--inv-fg:#0a0a0a;--inv-mute:#6b6b68}}
+:root[data-theme="dark"]{--bg:#0a0a0a;--fg:#fff;--soft:#161615;--mute:#a3a3a0;--line:#2a2a28;--inv-bg:#fff;--inv-fg:#0a0a0a;--inv-mute:#6b6b68}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font-weight:800;letter-spacing:-.02em}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;overflow-x:auto}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;transition:color .2s}
+nav a:hover{color:var(--fg)}
+.tag{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);font-weight:600}
+section{padding:96px 0}
+h1{font-size:clamp(44px,9vw,104px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:18px 0 24px}
+h2{font-size:clamp(30px,5vw,52px);letter-spacing:-.035em;line-height:1.08;font-weight:800;margin:12px 0 40px;max-width:16ch}
+.lead{font-size:clamp(17px,2vw,21px);color:var(--mute);max-width:56ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--fg);color:var(--fg);transition:.2s}
+.btn.fill{background:var(--fg);color:var(--bg)}
+.btn:hover{transform:translateY(-2px);opacity:.85}
+.hero{padding:84px 0 72px}
+.badge{display:inline-block;margin-top:22px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:500;background:var(--soft)}
+.band{background:var(--inv-bg);color:var(--inv-fg);padding:56px 0}
+.band .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px}
+.band .n{font-size:clamp(34px,5vw,54px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.band p{color:var(--inv-mute);font-size:14px;margin-top:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p{color:var(--mute);font-size:18px}
+.facts{display:grid;gap:0}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts span:first-child{color:var(--mute)}
+.facts span:last-child{font-weight:600;text-align:right}
+.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:30px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--fg)}
+.card .big{font-size:46px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:16px 0 8px}
+.card h3{font-size:17px;font-weight:600;margin-bottom:14px}
+.card ul{list-style:none;padding:0;color:var(--mute);font-size:14px}
+.card li{padding:7px 0;border-top:1px solid var(--line)}
+.card li b{color:var(--fg)}
+.alt{background:var(--soft)}
+.tl{border-left:1px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 44px 32px}
+.job::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--fg)}
+.job .d{font-size:13px;color:var(--mute);font-weight:500}
+.job h3{font-size:22px;letter-spacing:-.02em;margin:4px 0}
+.job .m{font-size:14px;color:var(--mute);margin-bottom:8px}
+.job p{max-width:62ch;color:var(--mute)}
+.job.top h3::after{content:"Founder";margin-left:12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--fg);color:var(--bg);vertical-align:middle;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.chips span{padding:10px 18px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:500;background:var(--bg)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.three .card{background:var(--bg)}
+.three p{color:var(--mute);font-size:15px}
+.contact{text-align:center}
+.contact h2{margin:12px auto 24px;max-width:14ch}
+.contact .lead{margin:0 auto}
+.contact .btns{justify-content:center}
+footer{padding:28px 0;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:32px}section{padding:64px 0}nav b{display:none}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>MAF.</b>
+<ul><li><a href="#about">About</a></li><li><a href="#results">Results</a></li><li><a href="#experience">Experience</a></li><li><a href="#creative">Creative</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="tag">Portfolio / 2026</div>
+<h1>Mohamed<br>Ahmed Fathy</h1>
+<p class="lead">Performance Marketer &amp; Senior Digital Marketing Specialist. Meta Ads, Google Ads and e-commerce growth across Egypt, Saudi Arabia, Australia and the United States.</p>
+<span class="badge">Co-founder, Orzen Agency</span>
+<div class="btns"><a class="btn fill" href="#results">View results</a><a class="btn" href="#contact">Get in touch</a></div>
+</div></header>
+
+<div class="band"><div class="wrap grid">
+<div class="rv"><div class="n">US$3M+</div><p>Ad spend managed on Meta and Google</p></div>
+<div class="rv"><div class="n">US$9M+</div><p>Revenue on campaigns across Australia, Hungary and the US</p></div>
+<div class="rv"><div class="n">EGP 8M+</div><p>Online sales contributed to, ROAS up to 86</p></div>
+<div class="rv"><div class="n">5M+</div><p>Views from content and campaigns</p></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+<div class="tag">Profile</div>
+<h2>Paid media and growth, built around measurable sales.</h2>
+<div class="about">
+<p class="rv">Digital and performance marketing specialist covering strategy, audience research, content planning, paid media and reporting across e-commerce, healthcare and service businesses. Has supported international brands in Australia, the United States, Canada, Hungary and Saudi Arabia.</p>
+<div class="facts rv">
+<div><span>Based in</span><span>Cairo, Egypt</span></div>
+<div><span>Markets</span><span>Egypt · KSA · Australia · US · Canada · Hungary</span></div>
+<div><span>Education</span><span>Business (Marketing), May University in Cairo (in progress)</span></div>
+<div><span>Focus</span><span>Meta Ads · Google Ads · E-commerce</span></div>
+</div></div>
+<div style="margin-top:48px" class="tag">Platforms &amp; tools</div>
+<div class="chips" style="margin-top:16px">
+<span>Meta Ads</span><span>Google Ads</span><span>TikTok Ads</span><span>GA4</span><span>GTM</span><span>Merchant Center</span><span>Mixpanel</span><span>AppsFlyer</span><span>Branch</span><span>Semrush</span>
+</div></div></section>
+
+<section id="results" class="alt"><div class="wrap">
+<div class="tag">Performance results</div>
+<h2>Numbers taken straight from ad accounts and store dashboards.</h2>
+<div class="cases">
+<article class="card rv"><div class="tag">International e-commerce</div><div class="big">A$3.99M</div><h3>Long-run growth on an Australian store, +63% sales</h3><ul><li><b>10.9K</b> orders, +77%</li><li><b>$506K</b> US store, +32% sales, +63% orders</li><li><b>4.06</b> ROAS on US$148.9K spend</li></ul></article>
+<article class="card rv"><div class="tag">Egypt e-commerce</div><div class="big">EGP 9.68M</div><h3>Scaling a Shopify store in one month, +36%</h3><ul><li><b>9,480</b> orders, +64%</li><li><b>4.03%</b> conversion rate</li><li><b>205.9K</b> sessions, +61%</li></ul></article>
+<article class="card rv"><div class="tag">Online retail</div><div class="big">EGP 4.7M</div><h3>Monthly Shopify sales, +147%</h3><ul><li><b>3,624</b> orders, +89%</li><li><b>696.3K</b> sessions in one month</li><li><b>EGP 2.18</b> lowest cost per conversation</li></ul></article>
+<article class="card rv"><div class="tag">Messaging campaigns</div><div class="big">EGP 6M+</div><h3>Sales generated through messaging</h3><ul><li><b>EGP 992K</b> spend across 39 campaigns</li><li><b>130K+</b> conversations</li><li><b>EGP 3.63–5.14</b> per conversation</li></ul></article>
+<article class="card rv"><div class="tag">Industrial e-commerce</div><div class="big">EGP 4.14M</div><h3>Store performance with real profit</h3><ul><li><b>3.98K</b> orders, 2.90% conversion</li><li><b>EGP 1.06M</b> net profit</li><li><b>126K</b> conversations at EGP 10.46</li></ul></article>
+<article class="card rv"><div class="tag">Fashion brand</div><div class="big">900 → 230</div><h3>Cost per purchase (EGP), from loss to profit</h3><ul><li><b>ROAS up to 6</b> on the account</li><li><b>EGP 148.1K</b> sales in 4 weeks, +1.3K%</li><li><b>EGP 800K</b> monthly Meta spend managed</li></ul></article>
+<article class="card rv"><div class="tag">Meta Ads ROAS</div><div class="big">16.65</div><h3>Purchase ROAS on a Cairo &amp; Giza ad set</h3><ul><li><b>8.47</b> average ROAS on EGP 267K spend</li><li><b>683</b> purchases, EGP 2.27M conversion value</li><li><b>10.72</b> ROAS on the top ad</li></ul></article>
+<article class="card rv"><div class="tag">Healthcare app</div><div class="big">10K</div><h3>Downloads from launch, with 7K active users</h3><ul><li><b>30K</b> social followers built</li><li>Full app growth plan</li></ul></article>
+<article class="card rv"><div class="tag">Organic &amp; social</div><div class="big">37.8M</div><h3>Views across managed pages</h3><ul><li><b>617.9K</b> link clicks, +592.5%</li><li><b>57.7K</b> new follows, +247.9%</li><li><b>21.1M</b> views on another page, +26.1%</li></ul></article>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<div class="tag">Experience</div>
+<h2>Selected roles.</h2>
+<div class="tl">
+<div class="job top rv"><h3>Co-founder, Orzen Agency</h3><p>Building a performance marketing agency focused on paid media, e-commerce growth and measurable sales for brands in Egypt and abroad.</p></div>
+<div class="job rv"><div class="d">Aug 2025 – Present</div><h3>Senior Digital Marketer &amp; Team Leader</h3><div class="m">Photography &amp; creator equipment retail · Part-time</div><p>Leads annual, quarterly and monthly planning, runs the team and the sales-focused paid campaigns. EGP 8M+ online sales contributed to.</p></div>
+<div class="job rv"><div class="d">Aug – Oct 2026</div><h3>Senior Performance Marketer</h3><div class="m">Remote</div><p>Managed about EGP 800K per month in Meta Ads for two clients. Fashion account: cost per purchase from EGP 900+ to EGP 230, ROAS up to 6.</p></div>
+<div class="job rv"><div class="d">Feb – Sep 2026</div><h3>Performance Marketer</h3><div class="m">Australia-based agency · Full-time</div><p>Meta and Google Ads for international e-commerce and B2B clients. One client's ad revenue grew from about US$300K to US$500K per month.</p></div>
+<div class="job rv"><div class="d">Feb – Sep 2026</div><h3>Senior Digital Marketer</h3><div class="m">Healthcare &amp; mental health · Remote</div><p>Built the app growth plan from launch to 10K downloads and 7K active users. Social presence grown to 30K followers.</p></div>
+<div class="job rv"><div class="d">Apr 2024 – Aug 2025</div><h3>Digital Marketing Specialist</h3><div class="m">Automotive accounts · Full-time</div><p>Social, content and Meta Ads for automotive and car rental brands. Content reached 5M+ views.</p></div>
+<div class="job rv"><div class="d">Freelance</div><h3>Media Buyer</h3><div class="m">Healthcare, e-commerce, legal, services</div><p>Ran paid campaigns for clinics, online stores, a law office and service businesses, including EGP 6M+ in sales through messaging.</p></div>
+</div></div></section>
+
+<section id="creative" class="alt"><div class="wrap">
+<div class="tag">Creative &amp; content strategy</div>
+<h2>Ideas, headlines, captions and design briefs.</h2>
+<div class="three">
+<div class="card rv"><h3>Automotive campaign</h3><p>A four-part campaign built on one idea, with a shared hashtag, QR code and call to action.</p></div>
+<div class="card rv"><h3>Content plans</h3><p>Each design paired with headline, platform, content type and caption, ready for the design and publishing team.</p></div>
+<div class="card rv"><h3>TikTok scripts</h3><p>Per-model scripts for a Saudi car dealership: hook, body, value proposition and call to action, 35–40 sec voiceover.</p></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<div class="tag">Contact</div>
+<h2>Let's talk growth.</h2>
+<p class="lead">I would be glad to walk you through any campaign, result or decision in this portfolio.</p>
+<div class="btns"><a class="btn fill" href="mailto:mido.ahmed.1493@gmail.com">mido.ahmed.1493@gmail.com</a><a class="btn" href="tel:+201275945785">+20 127 594 5785</a></div>
+<p class="lead" style="margin-top:28px;font-size:15px">Cairo, Egypt</p>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Mohamed Ahmed Fathy</span><span>Performance Marketer · Co-founder, Orzen Agency</span></div></footer>
+
+<script>
+(function(){
+var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
